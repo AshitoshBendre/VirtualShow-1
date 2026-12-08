@@ -260,7 +260,9 @@ public static class VirtualEventSession
         PlayerPrefs.SetString(ExpiryKey, expiry);
         PlayerPrefs.Save();
     }
-
+    
+    public 
+    
     private static bool TryParseExpiry(string raw, out DateTimeOffset result)
     {
         result = default;

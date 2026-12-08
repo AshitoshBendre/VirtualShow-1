@@ -94,13 +94,14 @@ public class GameManager : MonoBehaviour
         return m_Stalls;
     }
 
-    public void SetStallData(string stallName, bool active)
+    public void SetStallData(string stallName, bool active, string logoRectangle)
     {
         Stall l_stall = new Stall();
         l_stall.m_StallData = new StallData
         {
             m_stallName = stallName,
-            IsActive = active
+            IsActive = active,
+            m_LogoRectangle = logoRectangle
         };
         
         m_Stalls.Add(l_stall);
@@ -137,6 +138,7 @@ public class StallData
 {
     public string m_stallName;
     public bool IsActive;
+    public string m_LogoRectangle;
 }
 
 [Serializable]
